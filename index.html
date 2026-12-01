@@ -37,6 +37,8 @@
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "The AQ",
+      "softwareVersion": "1.2",
+      "datePublished": "2026-12-01",
       "operatingSystem": "ANDROID",
       "applicationCategory": "UtilitiesApplication",
       "url": "https://asjadqamar.github.io/",
@@ -198,10 +200,30 @@
             color: #475569;
         }
 
-        .download-note {
-            margin-top: 14px;
-            font-size: 0.85rem;
-            color: #64748b;
+        /* Version, Release Date & Size Row */
+        .app-meta {
+            margin-top: 18px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 10px 26px;
+            font-size: clamp(0.84rem, 2.3vw, 0.94rem);
+            color: #475569;
+        }
+
+        .meta-version {
+            font-weight: 500;
+            color: #334155;
+        }
+
+        .meta-size {
+            font-weight: 600;
+            color: #1e3a8a;
+            background-color: #f1f5f9;
+            border: 1px solid #dbe4f0;
+            padding: 4px 12px;
+            border-radius: 8px;
         }
 
         /* 4. Info Sections */
@@ -275,6 +297,9 @@
             .download-btn {
                 padding: 13px 26px;
             }
+            .app-meta {
+                gap: 8px 18px;
+            }
             .info-section {
                 padding: 18px 16px;
             }
@@ -308,7 +333,11 @@
                     <span class="btn-file">The AQ.apk</span>
                 </span>
             </a>
-            <p class="download-note">Free Android APK - Direct Official File</p>
+
+            <div class="app-meta">
+                <span class="meta-version">Version 1.2 | Released on 1/12/2026</span>
+                <span class="meta-size" id="apk-size-box">Size: <span id="apk-size">...</span></span>
+            </div>
         </main>
 
         <section class="card-box info-section">
@@ -345,6 +374,25 @@
             <p>Our Target is Your Happiness</p>
         </footer>
     </div>
+
+    <script>
+        (async function () {
+            const sizeEl = document.getElementById('apk-size');
+            const sizeBox = document.getElementById('apk-size-box');
+            try {
+                const res = await fetch('The%20AQ.apk', { method: 'HEAD' });
+                const bytes = res.headers.get('content-length');
+                if (res.ok && bytes) {
+                    const mb = (Number(bytes) / (1024 * 1024)).toFixed(2);
+                    sizeEl.textContent = mb + ' MB';
+                } else {
+                    sizeBox.style.display = 'none';
+                }
+            } catch (e) {
+                sizeBox.style.display = 'none';
+            }
+        })();
+    </script>
 
 </body>
 </html>

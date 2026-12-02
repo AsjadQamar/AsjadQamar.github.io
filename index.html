@@ -38,6 +38,7 @@
       "@type": "SoftwareApplication",
       "name": "The AQ",
       "softwareVersion": "1.2",
+      "fileSize": "1.75MB",
       "datePublished": "2026-12-01",
       "operatingSystem": "ANDROID",
       "applicationCategory": "UtilitiesApplication",
@@ -336,7 +337,7 @@
 
             <div class="app-meta">
                 <span class="meta-version">Version 1.2 | Released on 1/12/2026</span>
-                <span class="meta-size" id="apk-size-box">Size: <span id="apk-size">...</span></span>
+                <span class="meta-size">Size: 1.75 MB</span>
             </div>
         </main>
 
@@ -374,25 +375,6 @@
             <p>Our Target is Your Happiness</p>
         </footer>
     </div>
-
-    <script>
-        (async function () {
-            const sizeEl = document.getElementById('apk-size');
-            const sizeBox = document.getElementById('apk-size-box');
-            try {
-                const res = await fetch('The%20AQ.apk', { method: 'HEAD' });
-                const bytes = res.headers.get('content-length');
-                if (res.ok && bytes) {
-                    const mb = (Number(bytes) / (1024 * 1024)).toFixed(2);
-                    sizeEl.textContent = mb + ' MB';
-                } else {
-                    sizeBox.style.display = 'none';
-                }
-            } catch (e) {
-                sizeBox.style.display = 'none';
-            }
-        })();
-    </script>
 
 </body>
 </html>

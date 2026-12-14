@@ -3,15 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The AQ App - Official Download | Mohammad Asjad Qamar</title>
+    <title>The AQ - Official Website &amp; Android App Download</title>
 
     <!-- Canonical & SEO Meta Tags -->
     <link rel="canonical" href="https://asjadqamar.github.io/">
-    <meta name="description" content="Download The AQ Android APK for free. Official website for The AQ app, built by student developer Mohammad Asjad Qamar. Simple installation guide included.">
+    <meta name="description" content="The AQ official website. Download The AQ v1.3 Android APK for free. Created by student developer Mohammad Asjad Qamar.">
+    <meta name="keywords" content="The AQ, The AQ app, The AQ APK, The AQ official website, The AQ download, Mohammad Asjad Qamar">
     <meta name="author" content="Mohammad Asjad Qamar">
     <meta property="og:site_name" content="The AQ">
-    <meta property="og:title" content="The AQ App - Official Download">
-    <meta property="og:description" content="Download The AQ Android APK for free. Official website for The AQ app, created by student developer Mohammad Asjad Qamar.">
+    <meta property="og:title" content="The AQ - Official Website &amp; Android App Download">
+    <meta property="og:description" content="The AQ official website. Download The AQ v1.3 Android APK for free, built by student developer Mohammad Asjad Qamar.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://asjadqamar.github.io/">
     <meta property="og:image" content="https://asjadqamar.github.io/mylogo.png">
@@ -28,7 +29,7 @@
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": "The AQ",
-      "alternateName": "The AQ App",
+      "alternateName": ["The AQ App", "The AQ Official"],
       "url": "https://asjadqamar.github.io/"
     }
     </script>
@@ -37,9 +38,9 @@
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "The AQ",
-      "softwareVersion": "1.2",
+      "softwareVersion": "1.3",
       "fileSize": "1.75MB",
-      "datePublished": "2026-12-01",
+      "datePublished": "2026-12-14",
       "operatingSystem": "ANDROID",
       "applicationCategory": "UtilitiesApplication",
       "url": "https://asjadqamar.github.io/",
@@ -214,8 +215,8 @@
         }
 
         .meta-version {
-            font-weight: 500;
-            color: #334155;
+            font-weight: 600;
+            color: #1e293b;
         }
 
         .meta-size {
@@ -227,7 +228,80 @@
             border-radius: 8px;
         }
 
-        /* 4. Info Sections */
+        /* 4. Version History / Release Status Section */
+        .version-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .version-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 13px 16px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            background-color: #f8fafc;
+        }
+
+        .version-row.active-version {
+            background-color: #f4f8ff;
+            border-color: #c7dcff;
+        }
+
+        .version-row.expired-version {
+            background-color: #f8fafc;
+            border-color: #e2e8f0;
+            opacity: 0.85;
+        }
+
+        .version-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .version-title {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .expired-version .version-title {
+            color: #64748b;
+            text-decoration: line-through;
+        }
+
+        .version-date {
+            font-size: 0.84rem;
+            color: #64748b;
+        }
+
+        .status-badge {
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            border-radius: 999px;
+        }
+
+        .badge-latest {
+            background-color: #eaf2ff;
+            color: #1d4ed8;
+            border: 1px solid #bfd7ff;
+        }
+
+        .badge-expired {
+            background-color: #fef2f2;
+            color: #b91c1c;
+            border: 1px solid #fecaca;
+        }
+
+        /* 5. Info Sections */
         .info-section {
             padding: 24px 22px;
         }
@@ -265,7 +339,7 @@
             margin-bottom: 0;
         }
 
-        /* 5. Bottom Box: Target Line */
+        /* 6. Bottom Box: Target Line */
         .footer-box {
             padding: 18px 14px;
             text-align: center;
@@ -304,6 +378,9 @@
             .info-section {
                 padding: 18px 16px;
             }
+            .version-row {
+                padding: 12px 14px;
+            }
         }
     </style>
 </head>
@@ -315,7 +392,7 @@
         </header>
 
         <div class="logo-section">
-            <img src="mylogo.png" alt="The AQ App Logo" class="site-logo">
+            <img src="mylogo.png" alt="The AQ Official App Logo" class="site-logo">
         </div>
 
         <main class="card-box download-box">
@@ -336,15 +413,35 @@
             </a>
 
             <div class="app-meta">
-                <span class="meta-version">Version 1.2 | Released on 1/12/2026</span>
+                <span class="meta-version">Version 1.3 | Released on 14/12/2026</span>
                 <span class="meta-size">Size: 1.75 MB</span>
             </div>
         </main>
 
         <section class="card-box info-section">
+            <h2>Version History</h2>
+            <div class="version-list">
+                <div class="version-row active-version">
+                    <div class="version-info">
+                        <span class="version-title">Version 1.3</span>
+                        <span class="version-date">Released on 14/12/2026 &bull; Current Active Release</span>
+                    </div>
+                    <span class="status-badge badge-latest">Latest</span>
+                </div>
+                <div class="version-row expired-version">
+                    <div class="version-info">
+                        <span class="version-title">Version 1.2</span>
+                        <span class="version-date">Released on 1/12/2026 &bull; No longer supported</span>
+                    </div>
+                    <span class="status-badge badge-expired">Expired</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-box info-section">
             <h2>About The AQ</h2>
             <p>
-                This is the official website for The AQ Android app. It is designed to provide a clean, fast, and easy-to-use experience on mobile devices.
+                This is the official website for <strong>The AQ</strong> Android app. The AQ is designed to provide a clean, fast, and reliable experience on mobile devices.
             </p>
             <ul class="clean-list">
                 <li><strong>Clean Interface:</strong> Simple and uncluttered design built for smooth everyday use.</li>
@@ -367,7 +464,7 @@
         <section class="card-box info-section">
             <h2>About the Developer</h2>
             <p>
-                The AQ is an independent student developer project created completely from scratch by <strong>Mohammad Asjad Qamar</strong>. Both the Android application and this official website are built with a focus on simplicity, reliability, and continuous learning.
+                <strong>The AQ</strong> is an independent student developer project created completely from scratch by <strong>Mohammad Asjad Qamar</strong>. Both The AQ Android application and this official website are built with a focus on simplicity, reliability, and continuous learning.
             </p>
         </section>
 

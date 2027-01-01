@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The AQ - Official Website &amp; Android App Download</title>
+    <title>The AQ v1.4 - Official Website, 4K Video Downloader &amp; Android App</title>
 
     <!-- Canonical & SEO Meta Tags -->
     <link rel="canonical" href="https://asjadqamar.github.io/">
-    <meta name="description" content="The AQ official website. Download The AQ v1.3 Android APK for free. Created by student developer Mohammad Asjad Qamar.">
-    <meta name="keywords" content="The AQ, The AQ app, The AQ APK, The AQ official website, The AQ download, Mohammad Asjad Qamar">
+    <meta name="description" content="Download The AQ v1.4 Android APK for free. Now with a built-in Video Downloader — paste any link to download 4K, HD, Audio, and ultra-long 2 to 4 hour movies. Built by Mohammad Asjad Qamar.">
+    <meta name="keywords" content="The AQ, The AQ v1.4, The AQ app, The AQ video downloader, 4K video downloader APK, HD movie downloader, audio downloader Android, Mohammad Asjad Qamar">
     <meta name="author" content="Mohammad Asjad Qamar">
     <meta property="og:site_name" content="The AQ">
-    <meta property="og:title" content="The AQ - Official Website &amp; Android App Download">
-    <meta property="og:description" content="The AQ official website. Download The AQ v1.3 Android APK for free, built by student developer Mohammad Asjad Qamar.">
+    <meta property="og:title" content="The AQ v1.4 - Official Website &amp; Built-in 4K Video Downloader">
+    <meta property="og:description" content="Download The AQ v1.4 Android APK for free. Paste any link and download 4K videos, HD clips, audio, and 2 to 4 hour ultra-long movies easily.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://asjadqamar.github.io/">
     <meta property="og:image" content="https://asjadqamar.github.io/mylogo.png">
@@ -38,12 +38,14 @@
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "The AQ",
-      "softwareVersion": "1.3",
-      "fileSize": "1.86MB",
-      "datePublished": "2026-12-14",
+      "softwareVersion": "1.4",
+      "fileSize": "58MB",
+      "datePublished": "2027-01-01",
       "operatingSystem": "ANDROID",
       "applicationCategory": "UtilitiesApplication",
+      "description": "The AQ v1.4 Android app featuring a fast built-in video downloader supporting 4K, HD, audio, and ultra-long 2 to 4 hour movies via simple link paste.",
       "url": "https://asjadqamar.github.io/",
+      "downloadUrl": "https://github.com/AsjadQamar/AsjadQamar.github.io/releases/download/v1.4/The.AQ.apk",
       "author": {
         "@type": "Person",
         "name": "Mohammad Asjad Qamar"
@@ -74,7 +76,7 @@
 
         .page-wrapper {
             width: 100%;
-            max-width: 820px;
+            max-width: 860px;
             margin: 0 auto;
             display: flex;
             flex-direction: column;
@@ -106,7 +108,7 @@
             white-space: nowrap;
         }
 
-        /* 2. Welcome ke Theek Niche Bada Logo */
+        /* 2. Logo Section */
         .logo-section {
             width: 100%;
             display: flex;
@@ -137,6 +139,20 @@
             text-align: center;
         }
 
+        .new-pill {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            color: #1d4ed8;
+            background-color: #eaf2ff;
+            border: 1px solid #bfd7ff;
+            padding: 4px 14px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+
         .download-box h2 {
             font-size: clamp(1.3rem, 3.8vw, 2rem);
             font-weight: 600;
@@ -148,7 +164,7 @@
             font-size: clamp(0.9rem, 2.5vw, 1.02rem);
             color: #475569;
             margin-bottom: 24px;
-            max-width: 520px;
+            max-width: 560px;
         }
 
         .download-btn {
@@ -228,7 +244,256 @@
             border-radius: 8px;
         }
 
-        /* 4. Version History / Release Status Section */
+        /* 4. Info Sections */
+        .info-section {
+            padding: 24px 22px;
+        }
+
+        .info-section h2 {
+            font-size: clamp(1.1rem, 3.2vw, 1.4rem);
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .info-section p {
+            font-size: 0.96rem;
+            color: #334155;
+            margin-bottom: 12px;
+        }
+
+        .info-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .clean-list {
+            padding-left: 20px;
+            color: #334155;
+            font-size: 0.96rem;
+        }
+
+        .clean-list li {
+            margin-bottom: 8px;
+        }
+
+        .clean-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Format Tags Row */
+        .format-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 14px 0 16px 0;
+        }
+
+        .format-tag {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: #1e3a8a;
+            background-color: #f4f8ff;
+            border: 1px solid #c7dcff;
+            padding: 5px 12px;
+            border-radius: 8px;
+        }
+
+        /* 5. App Preview Screenshots (Built-in Clean Phone Mockups) */
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-top: 14px;
+        }
+
+        .phone-card {
+            background-color: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 22px;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            box-shadow: 0 4px 12px #e2e8f0;
+        }
+
+        .phone-notch {
+            width: 44px;
+            height: 4px;
+            background-color: #cbd5e1;
+            border-radius: 999px;
+            margin: 0 auto 2px auto;
+        }
+
+        .phone-screen {
+            background-color: #ffffff;
+            border: 1px solid #dbe4f0;
+            border-radius: 14px;
+            padding: 14px 12px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 12px;
+            min-height: 230px;
+        }
+
+        .mock-topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 8px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .mock-badge {
+            font-size: 0.68rem;
+            font-weight: 700;
+            color: #1d4ed8;
+            background-color: #eaf2ff;
+            padding: 2px 7px;
+            border-radius: 6px;
+        }
+
+        .mock-label {
+            font-size: 0.74rem;
+            font-weight: 600;
+            color: #475569;
+            margin-bottom: 5px;
+        }
+
+        .mock-input {
+            width: 100%;
+            background-color: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 0.74rem;
+            color: #334155;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .mock-btn {
+            width: 100%;
+            text-align: center;
+            background-color: #1d4ed8;
+            color: #ffffff;
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 9px 10px;
+            border-radius: 8px;
+        }
+
+        .mock-btn-light {
+            width: 100%;
+            text-align: center;
+            background-color: #eaf2ff;
+            color: #1e3a8a;
+            border: 1px solid #bfd7ff;
+            font-size: 0.76rem;
+            font-weight: 600;
+            padding: 8px 10px;
+            border-radius: 8px;
+        }
+
+        .mock-thumb {
+            background-color: #f1f5f9;
+            border: 1px solid #dbe4f0;
+            border-radius: 10px;
+            padding: 16px 10px;
+            text-align: center;
+        }
+
+        .mock-thumb-title {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .mock-thumb-sub {
+            font-size: 0.7rem;
+            color: #64748b;
+            margin-top: 2px;
+        }
+
+        .mock-qualities {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6px;
+        }
+
+        .mock-q-item {
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-align: center;
+            padding: 6px 4px;
+            border-radius: 6px;
+            border: 1px solid #dbe4f0;
+            background-color: #f8fafc;
+            color: #334155;
+        }
+
+        .mock-q-item.selected {
+            background-color: #eaf2ff;
+            border-color: #1d4ed8;
+            color: #1d4ed8;
+        }
+
+        .mock-progress-wrap {
+            background-color: #f8fafc;
+            border: 1px solid #dbe4f0;
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+        .mock-progress-head {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 6px;
+        }
+
+        .mock-bar-bg {
+            width: 100%;
+            height: 8px;
+            background-color: #e2e8f0;
+            border-radius: 999px;
+            overflow: hidden;
+            margin-bottom: 6px;
+        }
+
+        .mock-bar-fill {
+            width: 78%;
+            height: 100%;
+            background-color: #1d4ed8;
+            border-radius: 999px;
+        }
+
+        .mock-progress-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.68rem;
+            color: #64748b;
+        }
+
+        .phone-caption {
+            text-align: center;
+            font-size: 0.84rem;
+            font-weight: 600;
+            color: #334155;
+            padding-top: 2px;
+        }
+
+        /* 6. Version History / Release Status Section */
         .version-list {
             display: flex;
             flex-direction: column;
@@ -301,45 +566,7 @@
             border: 1px solid #fecaca;
         }
 
-        /* 5. Info Sections */
-        .info-section {
-            padding: 24px 22px;
-        }
-
-        .info-section h2 {
-            font-size: clamp(1.1rem, 3.2vw, 1.4rem);
-            font-weight: 700;
-            color: #0f172a;
-            margin-bottom: 12px;
-            padding-bottom: 8px;
-            border-bottom: 1px solid #e2e8f0;
-        }
-
-        .info-section p {
-            font-size: 0.96rem;
-            color: #334155;
-            margin-bottom: 10px;
-        }
-
-        .info-section p:last-child {
-            margin-bottom: 0;
-        }
-
-        .clean-list {
-            padding-left: 20px;
-            color: #334155;
-            font-size: 0.96rem;
-        }
-
-        .clean-list li {
-            margin-bottom: 8px;
-        }
-
-        .clean-list li:last-child {
-            margin-bottom: 0;
-        }
-
-        /* 6. Bottom Box: Target Line */
+        /* 7. Bottom Box: Target Line */
         .footer-box {
             padding: 18px 14px;
             text-align: center;
@@ -350,6 +577,14 @@
             font-weight: 600;
             color: #334155;
             letter-spacing: 0.4px;
+        }
+
+        @media (max-width: 720px) {
+            .preview-grid {
+                grid-template-columns: 1fr;
+                max-width: 340px;
+                margin: 14px auto 0 auto;
+            }
         }
 
         @media (max-width: 500px) {
@@ -396,42 +631,153 @@
         </div>
 
         <main class="card-box download-box">
+            <span class="new-pill">New Update &bull; Built-in Video Downloader</span>
             <h2>Download The AQ App for Android</h2>
             <p class="download-subtitle">
-                Official free Android app download for The AQ. Safe, lightweight, and built from scratch.
+                Official free Android app download for The AQ v1.4. Paste any video link and download 4K, HD, audio, and ultra-long 2 to 4 hour movies in one tap.
             </p>
-            <a href="The%20AQ.apk" download="The AQ.apk" class="download-btn">
+            <a href="https://github.com/AsjadQamar/AsjadQamar.github.io/releases/download/v1.4/The.AQ.apk" class="download-btn">
                 <svg class="download-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                     <polyline points="7 10 12 15 17 10"></polyline>
                     <line x1="12" y1="15" x2="12" y2="3"></line>
                 </svg>
                 <span class="btn-text">
-                    <span class="btn-main">Download</span>
+                    <span class="btn-main">Download v1.4</span>
                     <span class="btn-file">The AQ.apk</span>
                 </span>
             </a>
 
             <div class="app-meta">
-                <span class="meta-version">Version 1.3 | Released on 14/12/2026</span>
-                <span class="meta-size">Size: 1.86 MB</span>
+                <span class="meta-version">Version 1.4 | Released on 1/1/2027</span>
+                <span class="meta-size">Size: Estimated 58 MB</span>
             </div>
         </main>
 
+        <!-- New Feature: Built-in Video Downloader -->
+        <section class="card-box info-section">
+            <h2>What's New in Version 1.4 &mdash; Video Downloader</h2>
+            <p>
+                Version 1.4 introduces a powerful, all-in-one <strong>Video Downloader</strong> inside <strong>The AQ</strong>. Just copy any video link, paste it inside the app, and tap download &mdash; no complicated steps needed.
+            </p>
+            <div class="format-tags">
+                <span class="format-tag">4K Ultra HD</span>
+                <span class="format-tag">1080p &amp; 720p HD</span>
+                <span class="format-tag">Audio / MP3</span>
+                <span class="format-tag">2 to 4+ Hour Movies</span>
+                <span class="format-tag">One-Tap Paste &amp; Download</span>
+            </div>
+            <ul class="clean-list">
+                <li><strong>Simple Paste &amp; Download:</strong> Copy any supported video URL, paste it into The AQ, and start downloading instantly.</li>
+                <li><strong>All Formats Supported:</strong> Save videos in crystal-clear 4K Ultra HD, Full HD, standard HD, or extract pure audio files.</li>
+                <li><strong>Ultra-Long Movies Support:</strong> Engineered to handle full-length 2-hour, 4-hour, and ultra-long movies smoothly without interruptions.</li>
+                <li><strong>Clean &amp; Fast Experience:</strong> Direct saving to your Android device storage with zero clutter.</li>
+            </ul>
+        </section>
+
+        <!-- App Preview Screenshots (Paste Link & Download Flow) -->
+        <section class="card-box info-section">
+            <h2>App Preview &mdash; Paste Link &amp; Download</h2>
+            <p>
+                See how easy it is to download any video or full movie in The AQ v1.4 in three quick steps:
+            </p>
+            <div class="preview-grid">
+                <!-- Screen 1: Paste Link -->
+                <div class="phone-card">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="mock-topbar">
+                            <span>The AQ</span>
+                            <span class="mock-badge">v1.4</span>
+                        </div>
+                        <div>
+                            <div class="mock-label">Video Downloader</div>
+                            <div class="mock-input">https://video-link.com/watch?v=4k-movie</div>
+                        </div>
+                        <div style="display:flex; flex-direction:column; gap:6px;">
+                            <div class="mock-btn-light">Paste Link</div>
+                            <div class="mock-btn">Fetch Video</div>
+                        </div>
+                    </div>
+                    <div class="phone-caption">1. Paste Any Video Link</div>
+                </div>
+
+                <!-- Screen 2: Choose Quality -->
+                <div class="phone-card">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="mock-topbar">
+                            <span>Select Quality</span>
+                            <span class="mock-badge">Ready</span>
+                        </div>
+                        <div class="mock-thumb">
+                            <div class="mock-thumb-title">Full Length Movie</div>
+                            <div class="mock-thumb-sub">Duration: 03:45:20 &bull; 4K Available</div>
+                        </div>
+                        <div class="mock-qualities">
+                            <div class="mock-q-item selected">4K Ultra HD</div>
+                            <div class="mock-q-item">1080p HD</div>
+                            <div class="mock-q-item">720p HD</div>
+                            <div class="mock-q-item">Audio MP3</div>
+                        </div>
+                        <div class="mock-btn">Download Now</div>
+                    </div>
+                    <div class="phone-caption">2. Pick 4K, HD or Audio</div>
+                </div>
+
+                <!-- Screen 3: Ultra-Long Download Progress -->
+                <div class="phone-card">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="mock-topbar">
+                            <span>Downloads</span>
+                            <span class="mock-badge">Active</span>
+                        </div>
+                        <div class="mock-progress-wrap">
+                            <div class="mock-progress-head">
+                                <span>Ultra_Long_Movie_4K.mp4</span>
+                                <span>78%</span>
+                            </div>
+                            <div class="mock-bar-bg">
+                                <div class="mock-bar-fill"></div>
+                            </div>
+                            <div class="mock-progress-meta">
+                                <span>3h 45m Movie</span>
+                                <span>Fast Speed</span>
+                            </div>
+                        </div>
+                        <div class="mock-progress-wrap">
+                            <div class="mock-progress-head">
+                                <span>HQ_Audio_Track.mp3</span>
+                                <span>Done</span>
+                            </div>
+                            <div class="mock-progress-meta">
+                                <span>Saved to Device</span>
+                                <span>Audio</span>
+                            </div>
+                        </div>
+                        <div class="mock-btn-light">Saved to Gallery / Downloads</div>
+                    </div>
+                    <div class="phone-caption">3. Fast 2&ndash;4 Hr Movie Download</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Version History -->
         <section class="card-box info-section">
             <h2>Version History</h2>
             <div class="version-list">
                 <div class="version-row active-version">
                     <div class="version-info">
-                        <span class="version-title">Version 1.3</span>
-                        <span class="version-date">Released on 14/12/2026 &bull; Current Active Release</span>
+                        <span class="version-title">Version 1.4</span>
+                        <span class="version-date">Released on 1/1/2027 &bull; Added 4K/HD/Audio &amp; Ultra-Long Movie Video Downloader</span>
                     </div>
                     <span class="status-badge badge-latest">Latest</span>
                 </div>
                 <div class="version-row expired-version">
                     <div class="version-info">
-                        <span class="version-title">Version 1.2</span>
-                        <span class="version-date">Released on 1/12/2026 &bull; No longer supported</span>
+                        <span class="version-title">Version 1.3</span>
+                        <span class="version-date">Released on 14/12/2026 &bull; No longer supported</span>
                     </div>
                     <span class="status-badge badge-expired">Expired</span>
                 </div>
@@ -441,11 +787,11 @@
         <section class="card-box info-section">
             <h2>About The AQ</h2>
             <p>
-                This is the official website for <strong>The AQ</strong> Android app. The AQ is designed to provide a clean, fast, and reliable experience on mobile devices.
+                This is the official website for <strong>The AQ</strong> Android app. Designed for clean performance and everyday utility, The AQ now includes a dedicated video downloader that handles everything from short clips and audio tracks to 4K ultra-long movies.
             </p>
             <ul class="clean-list">
-                <li><strong>Clean Interface:</strong> Simple and uncluttered design built for smooth everyday use.</li>
-                <li><strong>Lightweight APK:</strong> Fast download and smooth performance on Android phones.</li>
+                <li><strong>Built-in Video Downloader:</strong> Paste any link and download 4K, HD, audio, and 2&ndash;4 hour long movies effortlessly.</li>
+                <li><strong>Clean Interface:</strong> Simple, fast, and uncluttered design built for smooth everyday use.</li>
                 <li><strong>Free Direct Download:</strong> Get the official The AQ.apk directly without extra steps.</li>
                 <li><strong>Regular Improvements:</strong> Continuously updated with refinements and new features.</li>
             </ul>
@@ -454,8 +800,8 @@
         <section class="card-box info-section">
             <h2>How to Install The AQ.apk</h2>
             <ol class="clean-list">
-                <li>Tap the <strong>Download (The AQ.apk)</strong> button above to save the APK file to your Android device.</li>
-                <li>Open your phone's <strong>Downloads</strong> folder and tap on <strong>The AQ.apk</strong>.</li>
+                <li>Tap the <strong>Download v1.4 (The AQ.apk)</strong> button above to save the APK file to your Android device.</li>
+                <li>Open your phone's <strong>Downloads</strong> folder and tap on <strong>The.AQ.apk</strong>.</li>
                 <li>If prompted, allow installation from your browser in Android settings (<strong>Install unknown apps</strong>).</li>
                 <li>Tap <strong>Install</strong> and wait a few seconds, then open <strong>The AQ</strong> app.</li>
             </ol>
